@@ -19,6 +19,7 @@ permissions: read-all
 jobs:
   zizmor:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     continue-on-error: true
     permissions:
       contents: read
@@ -35,6 +36,7 @@ jobs:
   # LICENSES/). Advisory for one loop, then graduates (LOOP.md policy).
   reuse:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     continue-on-error: true
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
